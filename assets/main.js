@@ -1,5 +1,16 @@
 // OPTIS · JS mínimo, sin dependencias ni terceros.
 (function () {
+  // Animación de entrada al hacer scroll (solo si hay IntersectionObserver y no se pide menos movimiento).
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !calm) {
+    document.documentElement.classList.add('js');
+    var targets = document.querySelectorAll('.section .card, .section .panel, .section .feature, .section .cta-box, .section .steps-big li, .section .faq details');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    targets.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+  }
+
   var toggle = document.querySelector('.nav-toggle');
   var menu = document.getElementById('menu');
   if (toggle && menu) {
