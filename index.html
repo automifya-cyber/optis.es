@@ -1,0 +1,2985 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="OPTIS ayuda a empresas a optimizar sus redes sociales y digitalizar sus procesos.">
+
+  <title>OPTIS | Marketing y Transformación Digital en Granada</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <!-- ICONOS -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+
+    /* =========================================
+       VARIABLES
+    ========================================= */
+
+    :root {
+      --bg: #07111f;
+      --bg-light: #0b1830;
+      --blue: #4f7cff;
+      --blue-light: #73a2ff;
+      --purple: #8067ff;
+      --text: #ffffff;
+      --text-soft: #aeb9cc;
+      --white-bg: #f5f7fb;
+      --dark-text: #162033;
+      --border: rgba(255,255,255,.09);
+    }
+
+
+    /* =========================================
+       RESET
+    ========================================= */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1180px, 90%);
+      margin: auto;
+    }
+
+
+    /* =========================================
+       BARRA SUPERIOR
+    ========================================= */
+
+    .topbar {
+      background: #050b14;
+      border-bottom: 1px solid var(--border);
+      padding: 9px 0;
+      font-size: 13px;
+      color: var(--text-soft);
+    }
+
+    .topbar-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .topbar-info {
+      display: flex;
+      gap: 25px;
+    }
+
+    .topbar-info i {
+      color: var(--blue-light);
+      margin-right: 6px;
+    }
+
+
+    /* =========================================
+       HEADER
+    ========================================= */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+
+      background: rgba(7,17,31,.90);
+      backdrop-filter: blur(15px);
+
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+
+    .navbar {
+      height: 78px;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+
+    /* LOGO */
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 5px;
+    }
+
+    .logo-symbol {
+      width: 31px;
+      height: 31px;
+
+      border-radius: 50%;
+
+      border: 8px solid var(--blue);
+      border-right-color: #15233b;
+
+      transform: rotate(-35deg);
+    }
+
+
+    /* MENÚ */
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+
+      color: #d6ddea;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      position: relative;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: white;
+    }
+
+    .nav-links a::after {
+      content: "";
+
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+
+      width: 0;
+      height: 2px;
+
+      background: var(--blue);
+
+      transition: .3s;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+
+    /* BOTONES */
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+
+      padding: 15px 25px;
+
+      border-radius: 10px;
+
+      font-weight: 600;
+      font-size: 14px;
+
+      transition: .3s;
+
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      color: white;
+
+      background:
+        linear-gradient(
+          135deg,
+          var(--blue),
+          var(--purple)
+        );
+
+      box-shadow:
+        0 12px 35px
+        rgba(79,124,255,.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+
+      box-shadow:
+        0 18px 45px
+        rgba(79,124,255,.4);
+    }
+
+    .btn-outline {
+      border: 1px solid #39558d;
+      color: white;
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,.06);
+      transform: translateY(-3px);
+    }
+
+
+    /* MENÚ MÓVIL */
+
+    .menu-button {
+      display: none;
+
+      background: transparent;
+      color: white;
+
+      border: none;
+      font-size: 24px;
+
+      cursor: pointer;
+    }
+
+
+    /* =========================================
+       HERO
+    ========================================= */
+
+    .hero {
+      min-height: 650px;
+
+      display: flex;
+      align-items: center;
+
+      position: relative;
+
+      background:
+
+        radial-gradient(
+          circle at 80% 30%,
+          rgba(71,102,255,.20),
+          transparent 25%
+        ),
+
+        linear-gradient(
+          135deg,
+          #07111f,
+          #0b1b38
+        );
+
+      overflow: hidden;
+    }
+
+
+    /* EFECTOS DE FONDO */
+
+    .hero::before {
+
+      content: "";
+
+      position: absolute;
+
+      width: 500px;
+      height: 500px;
+
+      border-radius: 50%;
+
+      background:
+        radial-gradient(
+          circle,
+          rgba(74,104,255,.16),
+          transparent 65%
+        );
+
+      top: -150px;
+      right: -100px;
+    }
+
+
+    .hero-grid {
+
+      position: relative;
+
+      display: grid;
+
+      grid-template-columns:
+        1fr 1fr;
+
+      align-items: center;
+
+      gap: 60px;
+
+      padding:
+        80px 0;
+    }
+
+
+    /* TEXTO HERO */
+
+    .hero-label {
+
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 8px;
+
+      padding:
+        9px 14px;
+
+      border-radius: 50px;
+
+      background:
+        rgba(80,124,255,.10);
+
+      border:
+        1px solid
+        rgba(100,140,255,.20);
+
+      color:
+        #a9c1ff;
+
+      font-size: 13px;
+
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+
+      font-family:
+        "Manrope",
+        sans-serif;
+
+      font-size:
+        clamp(
+          44px,
+          5vw,
+          68px
+        );
+
+      line-height:
+        1.05;
+
+      letter-spacing:
+        -2px;
+
+      margin-bottom:
+        25px;
+    }
+
+    .hero h1 span {
+
+      background:
+        linear-gradient(
+          90deg,
+          #57b0ff,
+          #9181ff
+        );
+
+      -webkit-background-clip:
+        text;
+
+      -webkit-text-fill-color:
+        transparent;
+    }
+
+    .hero-description {
+
+      color:
+        var(--text-soft);
+
+      font-size:
+        17px;
+
+      line-height:
+        1.8;
+
+      max-width:
+        570px;
+
+      margin-bottom:
+        32px;
+    }
+
+
+    .hero-buttons {
+
+      display:
+        flex;
+
+      gap:
+        15px;
+
+      flex-wrap:
+        wrap;
+
+      margin-bottom:
+        35px;
+    }
+
+
+    /* ESTADÍSTICAS */
+
+    .hero-stats {
+
+      display:
+        flex;
+
+      gap:
+        35px;
+
+      border-top:
+        1px solid
+        rgba(255,255,255,.08);
+
+      padding-top:
+        25px;
+    }
+
+    .hero-stat strong {
+
+      display:
+        block;
+
+      font-size:
+        23px;
+
+      margin-bottom:
+        4px;
+    }
+
+    .hero-stat span {
+
+      color:
+        #8795ad;
+
+      font-size:
+        12px;
+    }
+
+
+    /* =========================================
+       IMAGEN HERO
+    ========================================= */
+
+    .hero-image-area {
+
+      position:
+        relative;
+
+      height:
+        490px;
+
+      display:
+        flex;
+
+      align-items:
+        center;
+
+      justify-content:
+        center;
+    }
+
+
+    .hero-image {
+
+      width:
+        100%;
+
+      height:
+        400px;
+
+      object-fit:
+        cover;
+
+      border-radius:
+        24px;
+
+      filter:
+        brightness(.72)
+        saturate(.9);
+
+      box-shadow:
+        0 30px 70px
+        rgba(0,0,0,.45);
+    }
+
+
+    /* TARJETA FLOTANTE */
+
+    .floating-card {
+
+      position:
+        absolute;
+
+      left:
+        -30px;
+
+      bottom:
+        15px;
+
+      width:
+        230px;
+
+      padding:
+        20px;
+
+      border-radius:
+        18px;
+
+      background:
+        rgba(12,25,48,.88);
+
+      backdrop-filter:
+        blur(15px);
+
+      border:
+        1px solid
+        rgba(255,255,255,.10);
+
+      box-shadow:
+        0 20px 50px
+        rgba(0,0,0,.30);
+
+      animation:
+        floating
+        4s
+        ease-in-out
+        infinite;
+    }
+
+    .floating-card small {
+
+      color:
+        var(--text-soft);
+    }
+
+    .floating-card h3 {
+
+      font-size:
+        26px;
+
+      margin:
+        8px 0;
+
+      color:
+        white;
+    }
+
+    .growth {
+
+      color:
+        #43d69b;
+
+      font-size:
+        13px;
+    }
+
+
+    /* =========================================
+       LOGOS / CONFIANZA
+    ========================================= */
+
+    .trust {
+
+      background:
+        #091628;
+
+      border-top:
+        1px solid
+        rgba(255,255,255,.05);
+
+      border-bottom:
+        1px solid
+        rgba(255,255,255,.05);
+
+      padding:
+        28px 0;
+    }
+
+    .trust-content {
+
+      display:
+        flex;
+
+      justify-content:
+        space-between;
+
+      align-items:
+        center;
+
+      gap:
+        20px;
+
+      color:
+        #8492aa;
+
+      font-size:
+        14px;
+    }
+
+    .trust-brands {
+
+      display:
+        flex;
+
+      gap:
+        35px;
+
+      font-weight:
+        700;
+
+      color:
+        #60708a;
+    }
+
+
+    /* =========================================
+       SERVICIOS
+    ========================================= */
+
+    .services {
+
+      background:
+        var(--white-bg);
+
+      color:
+        var(--dark-text);
+
+      padding:
+        100px 0;
+    }
+
+    .section-label {
+
+      color:
+        #5273d8;
+
+      font-size:
+        12px;
+
+      letter-spacing:
+        2px;
+
+      font-weight:
+        700;
+
+      text-transform:
+        uppercase;
+
+      margin-bottom:
+        12px;
+    }
+
+    .section-center {
+
+      text-align:
+        center;
+    }
+
+    .section-title {
+
+      font-family:
+        "Manrope",
+        sans-serif;
+
+      font-size:
+        clamp(
+          32px,
+          4vw,
+          46px
+        );
+
+      letter-spacing:
+        -1.5px;
+
+      margin-bottom:
+        15px;
+    }
+
+    .section-description {
+
+      color:
+        #687488;
+
+      max-width:
+        650px;
+
+      margin:
+        auto;
+
+      line-height:
+        1.7;
+    }
+
+
+    /* TARJETAS */
+
+    .service-grid {
+
+      display:
+        grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      gap:
+        22px;
+
+      margin-top:
+        55px;
+    }
+
+    .service-card {
+
+      background:
+        white;
+
+      padding:
+        30px;
+
+      border-radius:
+        18px;
+
+      border:
+        1px solid
+        #e2e7f0;
+
+      transition:
+        .35s;
+
+      position:
+        relative;
+
+      overflow:
+        hidden;
+    }
+
+    .service-card::before {
+
+      content:
+        "";
+
+      position:
+        absolute;
+
+      top:
+        0;
+
+      left:
+        0;
+
+      width:
+        100%;
+
+      height:
+        4px;
+
+      background:
+        linear-gradient(
+          90deg,
+          var(--blue),
+          var(--purple)
+        );
+
+      transform:
+        scaleX(0);
+
+      transition:
+        .35s;
+    }
+
+    .service-card:hover::before {
+
+      transform:
+        scaleX(1);
+    }
+
+    .service-card:hover {
+
+      transform:
+        translateY(-10px);
+
+      box-shadow:
+        0 25px 50px
+        rgba(26,48,85,.12);
+    }
+
+
+    .service-icon {
+
+      width:
+        58px;
+
+      height:
+        58px;
+
+      display:
+        flex;
+
+      align-items:
+        center;
+
+      justify-content:
+        center;
+
+      border-radius:
+        15px;
+
+      background:
+        linear-gradient(
+          135deg,
+          #edf2ff,
+          #f2efff
+        );
+
+      color:
+        #5479e7;
+
+      font-size:
+        23px;
+
+      margin-bottom:
+        22px;
+    }
+
+    .service-card h3 {
+
+      margin-bottom:
+        12px;
+
+      font-size:
+        19px;
+    }
+
+    .service-card p {
+
+      color:
+        #697587;
+
+      font-size:
+        14px;
+
+      line-height:
+        1.7;
+    }
+
+
+    /* =========================================
+       SECCIÓN IMAGEN + TEXTO
+    ========================================= */
+
+    .digital {
+
+      padding:
+        110px 0;
+
+      background:
+        white;
+
+      color:
+        var(--dark-text);
+    }
+
+    .digital-grid {
+
+      display:
+        grid;
+
+      grid-template-columns:
+        1fr 1fr;
+
+      gap:
+        80px;
+
+      align-items:
+        center;
+    }
+
+    .digital-image {
+
+      position:
+        relative;
+    }
+
+    .digital-image img {
+
+      width:
+        100%;
+
+      height:
+        500px;
+
+      object-fit:
+        cover;
+
+      border-radius:
+        25px;
+    }
+
+    .experience-box {
+
+      position:
+        absolute;
+
+      bottom:
+        -25px;
+
+      right:
+        -25px;
+
+      padding:
+        25px;
+
+      border-radius:
+        18px;
+
+      background:
+        linear-gradient(
+          135deg,
+          var(--blue),
+          var(--purple)
+        );
+
+      color:
+        white;
+
+      box-shadow:
+        0 20px 45px
+        rgba(80,100,255,.3);
+    }
+
+    .experience-box strong {
+
+      display:
+        block;
+
+      font-size:
+        32px;
+    }
+
+
+    /* LISTA */
+
+    .check-list {
+
+      list-style:
+        none;
+
+      margin-top:
+        30px;
+
+      display:
+        grid;
+
+      gap:
+        15px;
+    }
+
+    .check-list li {
+
+      display:
+        flex;
+
+      align-items:
+        center;
+
+      gap:
+        12px;
+
+      color:
+        #556174;
+    }
+
+    .check-list i {
+
+      width:
+        25px;
+
+      height:
+        25px;
+
+      display:
+        flex;
+
+      align-items:
+        center;
+
+      justify-content:
+        center;
+
+      border-radius:
+        50%;
+
+      background:
+        #eaf0ff;
+
+      color:
+        var(--blue);
+
+      font-size:
+        11px;
+    }
+
+
+    /* =========================================
+       PROCESO
+    ========================================= */
+
+    .process {
+
+      padding:
+        100px 0;
+
+      background:
+        #09172b;
+    }
+
+    .process-grid {
+
+      display:
+        grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      gap:
+        25px;
+
+      margin-top:
+        55px;
+    }
+
+    .process-item {
+
+      padding:
+        25px;
+
+      position:
+        relative;
+    }
+
+    .process-number {
+
+      font-size:
+        58px;
+
+      font-weight:
+        800;
+
+      color:
+        rgba(100,130,255,.16);
+
+      line-height:
+        1;
+
+      margin-bottom:
+        20px;
+    }
+
+    .process-item h3 {
+
+      margin-bottom:
+        10px;
+
+      font-size:
+        19px;
+    }
+
+    .process-item p {
+
+      color:
+        #93a0b6;
+
+      font-size:
+        14px;
+
+      line-height:
+        1.7;
+    }
+
+
+    /* =========================================
+       GRANADA
+    ========================================= */
+
+    .location {
+
+      position:
+        relative;
+
+      padding:
+        110px 0;
+
+      background:
+        linear-gradient(
+          rgba(5,12,24,.78),
+          rgba(5,12,24,.88)
+        ),
+
+        url("https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=1800&q=80");
+
+      background-size:
+        cover;
+
+      background-position:
+        center;
+
+      text-align:
+        center;
+    }
+
+    .location-content {
+
+      max-width:
+        750px;
+
+      margin:
+        auto;
+    }
+
+    .location-icon {
+
+      width:
+        70px;
+
+      height:
+        70px;
+
+      display:
+        flex;
+
+      align-items:
+        center;
+
+      justify-content:
+        center;
+
+      margin:
+        auto auto 25px;
+
+      border-radius:
+        50%;
+
+      background:
+        rgba(82,120,255,.16);
+
+      border:
+        1px solid
+        rgba(120,150,255,.35);
+
+      color:
+        #8aacff;
+
+      font-size:
+        28px;
+    }
+
+    .location p {
+
+      color:
+        #c1cad9;
+
+      line-height:
+        1.8;
+
+      margin-bottom:
+        30px;
+    }
+
+
+    /* =========================================
+       CONTACTO
+    ========================================= */
+
+    .contact {
+
+      padding:
+        110px 0;
+
+      background:
+        var(--white-bg);
+
+      color:
+        var(--dark-text);
+    }
+
+    .contact-grid {
+
+      display:
+        grid;
+
+      grid-template-columns:
+        .9fr 1.1fr;
+
+      gap:
+        70px;
+
+      align-items:
+        start;
+    }
+
+    .contact-info p {
+
+      color:
+        #667287;
+
+      line-height:
+        1.8;
+
+      margin-top:
+        20px;
+    }
+
+
+    .contact-details {
+
+      margin-top:
+        35px;
+
+      display:
+        grid;
+
+      gap:
+        18px;
+    }
+
+    .contact-detail {
+
+      display:
+        flex;
+
+      align-items:
+        center;
+
+      gap:
+        15px;
+    }
+
+    .contact-detail i {
+
+      width:
+        45px;
+
+      height:
+        45px;
+
+      display:
+        flex;
+
+      align-items:
+        center;
+
+      justify-content:
+        center;
+
+      border-radius:
+        12px;
+
+      background:
+        #eaf0ff;
+
+      color:
+        var(--blue);
+    }
+
+
+    /* FORMULARIO */
+
+    .contact-form {
+
+      background:
+        white;
+
+      padding:
+        35px;
+
+      border-radius:
+        20px;
+
+      box-shadow:
+        0 20px 50px
+        rgba(25,40,70,.10);
+    }
+
+    .form-row {
+
+      display:
+        grid;
+
+      grid-template-columns:
+        1fr 1fr;
+
+      gap:
+        15px;
+    }
+
+    .form-group {
+
+      margin-bottom:
+        18px;
+    }
+
+    label {
+
+      display:
+        block;
+
+      font-size:
+        13px;
+
+      font-weight:
+        600;
+
+      margin-bottom:
+        7px;
+    }
+
+    input,
+    textarea {
+
+      width:
+        100%;
+
+      padding:
+        14px;
+
+      border:
+        1px solid
+        #dce2ec;
+
+      border-radius:
+        9px;
+
+      font-family:
+        inherit;
+
+      outline:
+        none;
+
+      transition:
+        .3s;
+    }
+
+    input:focus,
+    textarea:focus {
+
+      border-color:
+        var(--blue);
+
+      box-shadow:
+        0 0 0 4px
+        rgba(79,124,255,.10);
+    }
+
+    textarea {
+
+      resize:
+        vertical;
+
+      min-height:
+        130px;
+    }
+
+    .contact-form button {
+
+      border:
+        none;
+
+      width:
+        100%;
+    }
+
+
+    /* =========================================
+       WHATSAPP
+    ========================================= */
+
+    .whatsapp {
+
+      position:
+        fixed;
+
+      right:
+        25px;
+
+      bottom:
+        25px;
+
+      width:
+        60px;
+
+      height:
+        60px;
+
+      border-radius:
+        50%;
+
+      display:
+        flex;
+
+      align-items:
+        center;
+
+      justify-content:
+        center;
+
+      background:
+        #25D366;
+
+      color:
+        white;
+
+      font-size:
+        30px;
+
+      z-index:
+        999;
+
+      box-shadow:
+        0 12px 30px
+        rgba(0,0,0,.3);
+
+      animation:
+        pulse
+        2s
+        infinite;
+    }
+
+    .whatsapp:hover {
+
+      transform:
+        scale(1.1);
+    }
+
+
+    /* =========================================
+       FOOTER
+    ========================================= */
+
+    footer {
+
+      background:
+        #050b14;
+
+      padding:
+        35px 0;
+
+      color:
+        #758198;
+
+      font-size:
+        13px;
+    }
+
+    .footer-content {
+
+      display:
+        flex;
+
+      justify-content:
+        space-between;
+
+      align-items:
+        center;
+
+      gap:
+        20px;
+    }
+
+
+    /* =========================================
+       ANIMACIONES
+    ========================================= */
+
+    @keyframes floating {
+
+      0%,
+      100% {
+
+        transform:
+          translateY(0);
+      }
+
+      50% {
+
+        transform:
+          translateY(-12px);
+      }
+    }
+
+
+    @keyframes pulse {
+
+      0% {
+
+        box-shadow:
+          0 0 0 0
+          rgba(37,211,102,.55);
+      }
+
+      70% {
+
+        box-shadow:
+          0 0 0 18px
+          rgba(37,211,102,0);
+      }
+
+      100% {
+
+        box-shadow:
+          0 0 0 0
+          rgba(37,211,102,0);
+      }
+    }
+
+
+    /* ANIMACIÓN AL HACER SCROLL */
+
+    .reveal {
+
+      opacity:
+        0;
+
+      transform:
+        translateY(35px);
+
+      transition:
+        opacity .8s ease,
+        transform .8s ease;
+    }
+
+    .reveal.active {
+
+      opacity:
+        1;
+
+      transform:
+        translateY(0);
+    }
+
+
+    /* =========================================
+       RESPONSIVE
+    ========================================= */
+
+    @media (max-width: 950px) {
+
+      .nav-links,
+      .navbar > .btn {
+        display:
+          none;
+      }
+
+      .menu-button {
+        display:
+          block;
+      }
+
+      .hero-grid,
+      .digital-grid,
+      .contact-grid {
+
+        grid-template-columns:
+          1fr;
+      }
+
+      .service-grid,
+      .process-grid {
+
+        grid-template-columns:
+          repeat(2, 1fr);
+      }
+
+      .hero-image-area {
+
+        height:
+          420px;
+      }
+
+      .topbar-content {
+
+        justify-content:
+          center;
+      }
+
+      .topbar-info {
+
+        flex-wrap:
+          wrap;
+
+        justify-content:
+          center;
+      }
+
+      .trust-content {
+
+        flex-direction:
+          column;
+
+        text-align:
+          center;
+      }
+    }
+
+
+    @media (max-width: 600px) {
+
+      .topbar-info {
+
+        gap:
+          10px;
+      }
+
+      .hero {
+
+        min-height:
+          auto;
+      }
+
+      .hero-grid {
+
+        padding:
+          65px 0;
+      }
+
+      .hero h1 {
+
+        font-size:
+          43px;
+      }
+
+      .hero-stats {
+
+        gap:
+          20px;
+
+        flex-wrap:
+          wrap;
+      }
+
+      .hero-image-area {
+
+        height:
+          330px;
+      }
+
+      .hero-image {
+
+        height:
+          300px;
+      }
+
+      .floating-card {
+
+        left:
+          10px;
+
+        bottom:
+          -10px;
+      }
+
+      .service-grid,
+      .process-grid {
+
+        grid-template-columns:
+          1fr;
+      }
+
+      .digital {
+
+        padding:
+          80px 0;
+      }
+
+      .digital-image img {
+
+        height:
+          380px;
+      }
+
+      .experience-box {
+
+        right:
+          10px;
+      }
+
+      .form-row {
+
+        grid-template-columns:
+          1fr;
+      }
+
+      .contact-form {
+
+        padding:
+          25px;
+      }
+
+      .footer-content {
+
+        flex-direction:
+          column;
+
+        text-align:
+          center;
+      }
+
+      .trust-brands {
+
+        flex-wrap:
+          wrap;
+
+        justify-content:
+          center;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+
+  <!-- =====================================
+       BARRA SUPERIOR
+  ====================================== -->
+
+  <div class="topbar">
+
+    <div class="container topbar-content">
+
+      <div class="topbar-info">
+
+        <span>
+          <i class="fa-solid fa-location-dot"></i>
+          Granada, España
+        </span>
+
+        <a href="tel:+34603024113">
+          <i class="fa-solid fa-phone"></i>
+          603 024 113
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- =====================================
+       HEADER
+  ====================================== -->
+
+  <header>
+
+    <div class="container navbar">
+
+      <a href="#inicio" class="logo">
+
+        <span class="logo-symbol"></span>
+
+        OPTIS
+
+      </a>
+
+
+      <nav class="nav-links">
+
+        <a href="#inicio">Inicio</a>
+
+        <a href="#servicios">Servicios</a>
+
+        <a href="#digitalizacion">Digitalización</a>
+
+        <a href="#proceso">Nuestro proceso</a>
+
+        <a href="#contacto">Contacto</a>
+
+      </nav>
+
+
+      <a
+        href="https://wa.me/34603024113?text=Hola%20OPTIS%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n."
+        class="btn btn-primary"
+        target="_blank"
+      >
+        Hablemos
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+
+      <button
+        class="menu-button"
+        onclick="toggleMenu()"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- =====================================
+       HERO
+  ====================================== -->
+
+  <section
+    class="hero"
+    id="inicio"
+  >
+
+    <div class="container hero-grid">
+
+
+      <!-- TEXTO -->
+
+      <div class="hero-content reveal">
+
+        <div class="hero-label">
+
+          <i class="fa-solid fa-sparkles"></i>
+
+          Soluciones digitales para empresas
+
+        </div>
+
+
+        <h1>
+
+          Impulsamos tu presencia
+          <span>digital.</span>
+
+        </h1>
+
+
+        <p class="hero-description">
+
+          En OPTIS ayudamos a empresas y profesionales
+          a optimizar sus redes sociales, mejorar su
+          presencia online y digitalizar sus procesos
+          para crecer de forma más eficiente.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+          <a
+            href="#servicios"
+            class="btn btn-primary"
+          >
+
+            Descubre nuestros servicios
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+          </a>
+
+
+          <a
+            href="https://wa.me/34603024113?text=Hola%20OPTIS%2C%20quiero%20solicitar%20una%20asesor%C3%ADa."
+            target="_blank"
+            class="btn btn-outline"
+          >
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            Solicitar asesoría
+
+          </a>
+
+        </div>
+
+
+        <div class="hero-stats">
+
+          <div class="hero-stat">
+
+            <strong>
+              Estrategia
+            </strong>
+
+            <span>
+              Personalizada
+            </span>
+
+          </div>
+
+
+          <div class="hero-stat">
+
+            <strong>
+              Resultados
+            </strong>
+
+            <span>
+              Medibles
+            </span>
+
+          </div>
+
+
+          <div class="hero-stat">
+
+            <strong>
+              Granada
+            </strong>
+
+            <span>
+              Con visión digital
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- IMAGEN -->
+
+      <div
+        class="hero-image-area reveal"
+      >
+
+        <!-- Puedes sustituir esta imagen
+             por una imagen propia -->
+
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
+          alt="Equipo trabajando en estrategia digital"
+        >
+
+
+        <div class="floating-card">
+
+          <small>
+            Crecimiento digital
+          </small>
+
+          <h3>
+            + Estrategia
+          </h3>
+
+          <span class="growth">
+
+            <i class="fa-solid fa-arrow-trend-up"></i>
+
+            Optimización continua
+
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =====================================
+       CONFIANZA
+  ====================================== -->
+
+  <section class="trust">
+
+    <div class="container trust-content">
+
+      <span>
+        Estrategia, creatividad y tecnología
+        para impulsar tu negocio.
+      </span>
+
+      <div class="trust-brands">
+
+        <span>ESTRATEGIA</span>
+
+        <span>CREATIVIDAD</span>
+
+        <span>TECNOLOGÍA</span>
+
+        <span>RESULTADOS</span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =====================================
+       SERVICIOS
+  ====================================== -->
+
+  <section
+    class="services"
+    id="servicios"
+  >
+
+    <div class="container">
+
+
+      <div class="section-center reveal">
+
+        <div class="section-label">
+
+          Nuestros servicios
+
+        </div>
+
+
+        <h2 class="section-title">
+
+          Todo lo que tu empresa necesita
+          para crecer en digital
+
+        </h2>
+
+
+        <p class="section-description">
+
+          Creamos soluciones adaptadas a cada negocio.
+          No trabajamos con estrategias genéricas:
+          analizamos tu empresa y buscamos las mejores
+          oportunidades para crecer.
+
+        </p>
+
+      </div>
+
+
+
+      <div class="service-grid">
+
+
+        <!-- SERVICIO 1 -->
+
+        <article class="service-card reveal">
+
+          <div class="service-icon">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+          </div>
+
+
+          <h3>
+            Redes Sociales
+          </h3>
+
+
+          <p>
+
+            Creamos estrategias de contenido y
+            optimizamos tu presencia en redes sociales
+            para conectar con tu público.
+
+          </p>
+
+        </article>
+
+
+
+        <!-- SERVICIO 2 -->
+
+        <article class="service-card reveal">
+
+          <div class="service-icon">
+
+            <i class="fa-solid fa-laptop-code"></i>
+
+          </div>
+
+
+          <h3>
+            Digitalización
+          </h3>
+
+
+          <p>
+
+            Ayudamos a modernizar procesos y
+            herramientas para mejorar la eficiencia
+            de tu empresa.
+
+          </p>
+
+        </article>
+
+
+
+        <!-- SERVICIO 3 -->
+
+        <article class="service-card reveal">
+
+          <div class="service-icon">
+
+            <i class="fa-solid fa-pen-ruler"></i>
+
+          </div>
+
+
+          <h3>
+            Branding y Contenido
+          </h3>
+
+
+          <p>
+
+            Construimos una identidad visual sólida
+            y creamos contenido que representa
+            realmente tu negocio.
+
+          </p>
+
+        </article>
+
+
+
+        <!-- SERVICIO 4 -->
+
+        <article class="service-card reveal">
+
+          <div class="service-icon">
+
+            <i class="fa-solid fa-chart-pie"></i>
+
+          </div>
+
+
+          <h3>
+            Análisis y Optimización
+          </h3>
+
+
+          <p>
+
+            Medimos resultados y mejoramos cada acción
+            para que tus recursos tengan un mayor
+            impacto.
+
+          </p>
+
+        </article>
+
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =====================================
+       DIGITALIZACIÓN
+  ====================================== -->
+
+  <section
+    class="digital"
+    id="digitalizacion"
+  >
+
+    <div class="container digital-grid">
+
+
+      <!-- IMAGEN -->
+
+      <div
+        class="digital-image reveal"
+      >
+
+        <img
+          src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80"
+          alt="Equipo trabajando en transformación digital"
+        >
+
+
+        <div class="experience-box">
+
+          <strong>
+            OPTIS
+          </strong>
+
+          Tu aliado digital
+
+        </div>
+
+      </div>
+
+
+
+      <!-- TEXTO -->
+
+      <div class="reveal">
+
+        <div class="section-label">
+
+          Transformación digital
+
+        </div>
+
+
+        <h2 class="section-title">
+
+          Digitaliza tu empresa
+          sin complicaciones
+
+        </h2>
+
+
+        <p class="section-description"
+           style="margin-left:0;">
+
+          La tecnología debe ayudarte, no complicarte.
+          En OPTIS buscamos herramientas y procesos
+          que se adapten a las necesidades reales
+          de tu empresa.
+
+        </p>
+
+
+        <ul class="check-list">
+
+          <li>
+
+            <i class="fa-solid fa-check"></i>
+
+            Optimización de procesos internos
+
+          </li>
+
+
+          <li>
+
+            <i class="fa-solid fa-check"></i>
+
+            Mejora de la presencia online
+
+          </li>
+
+
+          <li>
+
+            <i class="fa-solid fa-check"></i>
+
+            Estrategias digitales personalizadas
+
+          </li>
+
+
+          <li>
+
+            <i class="fa-solid fa-check"></i>
+
+            Acompañamiento durante el proceso
+
+          </li>
+
+        </ul>
+
+
+        <br>
+
+
+        <a
+          href="https://wa.me/34603024113?text=Hola%20OPTIS%2C%20quiero%20digitalizar%20mi%20empresa."
+          target="_blank"
+          class="btn btn-primary"
+        >
+
+          Hablemos de tu empresa
+
+          <i class="fa-brands fa-whatsapp"></i>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =====================================
+       PROCESO
+  ====================================== -->
+
+  <section
+    class="process"
+    id="proceso"
+  >
+
+    <div class="container">
+
+
+      <div
+        class="section-center reveal"
+      >
+
+        <div class="section-label">
+
+          Cómo trabajamos
+
+        </div>
+
+
+        <h2 class="section-title">
+
+          Un proceso claro.
+          Resultados reales.
+
+        </h2>
+
+
+        <p class="section-description">
+
+          Te acompañamos desde el primer análisis
+          hasta la optimización continua.
+
+        </p>
+
+      </div>
+
+
+
+      <div class="process-grid">
+
+
+        <div class="process-item reveal">
+
+          <div class="process-number">
+            01
+          </div>
+
+          <h3>
+            Analizamos
+          </h3>
+
+          <p>
+            Conocemos tu empresa, tus objetivos
+            y tus oportunidades.
+          </p>
+
+        </div>
+
+
+
+        <div class="process-item reveal">
+
+          <div class="process-number">
+            02
+          </div>
+
+          <h3>
+            Diseñamos
+          </h3>
+
+          <p>
+            Creamos una estrategia adaptada
+            a tus necesidades.
+          </p>
+
+        </div>
+
+
+
+        <div class="process-item reveal">
+
+          <div class="process-number">
+            03
+          </div>
+
+          <h3>
+            Implementamos
+          </h3>
+
+          <p>
+            Ponemos en marcha las soluciones
+            y herramientas necesarias.
+          </p>
+
+        </div>
+
+
+
+        <div class="process-item reveal">
+
+          <div class="process-number">
+            04
+          </div>
+
+          <h3>
+            Optimizamos
+          </h3>
+
+          <p>
+            Medimos los resultados y mejoramos
+            continuamente.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =====================================
+       GRANADA
+  ====================================== -->
+
+  <section class="location">
+
+    <div
+      class="container location-content reveal"
+    >
+
+      <div class="location-icon">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+      </div>
+
+
+      <div class="section-label">
+
+        Estamos en Granada
+
+      </div>
+
+
+      <h2 class="section-title">
+
+        Soluciones digitales desde Granada
+        para empresas que quieren crecer.
+
+      </h2>
+
+
+      <p>
+
+        Trabajamos con empresas y profesionales
+        de Granada y de cualquier lugar que quieran
+        mejorar su presencia digital, optimizar sus
+        procesos y avanzar hacia el futuro.
+
+      </p>
+
+
+      <a
+        href="https://wa.me/34603024113?text=Hola%20OPTIS%2C%20soy%20de%20Granada%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n."
+        target="_blank"
+        class="btn btn-primary"
+      >
+
+        Contactar por WhatsApp
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+      </a>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =====================================
+       CONTACTO
+  ====================================== -->
+
+  <section
+    class="contact"
+    id="contacto"
+  >
+
+    <div class="container contact-grid">
+
+
+      <!-- INFORMACIÓN -->
+
+      <div
+        class="contact-info reveal"
+      >
+
+        <div class="section-label">
+
+          Contacto
+
+        </div>
+
+
+        <h2 class="section-title">
+
+          Hablemos de tu próximo paso digital.
+
+        </h2>
+
+
+        <p>
+
+          Cuéntanos qué necesita tu empresa.
+          Estudiaremos tu situación y veremos
+          cómo podemos ayudarte.
+
+        </p>
+
+
+        <div class="contact-details">
+
+
+          <a
+            href="https://wa.me/34603024113"
+            target="_blank"
+            class="contact-detail"
+          >
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            <div>
+
+              <strong>
+                WhatsApp
+              </strong>
+
+              <p style="margin:0;">
+                603 024 113
+              </p>
+
+            </div>
+
+          </a>
+
+
+
+          <div class="contact-detail">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <div>
+
+              <strong>
+                Ubicación
+              </strong>
+
+              <p style="margin:0;">
+                Granada, España
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="contact-detail">
+
+            <i class="fa-solid fa-globe"></i>
+
+            <div>
+
+              <strong>
+                OPTIS
+              </strong>
+
+              <p style="margin:0;">
+                Marketing y transformación digital
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+      <!-- FORMULARIO -->
+
+      <form
+        class="contact-form reveal"
+        id="contactForm"
+      >
+
+        <div class="form-row">
+
+          <div class="form-group">
+
+            <label>
+              Nombre
+            </label>
+
+            <input
+              type="text"
+              id="name"
+              placeholder="Tu nombre"
+              required
+            >
+
+          </div>
+
+
+          <div class="form-group">
+
+            <label>
+              Empresa
+            </label>
+
+            <input
+              type="text"
+              id="company"
+              placeholder="Nombre de tu empresa"
+            >
+
+          </div>
+
+        </div>
+
+
+
+        <div class="form-row">
+
+          <div class="form-group">
+
+            <label>
+              Teléfono
+            </label>
+
+            <input
+              type="tel"
+              id="phone"
+              placeholder="Tu teléfono"
+            >
+
+          </div>
+
+
+          <div class="form-group">
+
+            <label>
+              Email
+            </label>
+
+            <input
+              type="email"
+              id="email"
+              placeholder="tu@email.com"
+              required
+            >
+
+          </div>
+
+        </div>
+
+
+
+        <div class="form-group">
+
+          <label>
+            ¿Cómo podemos ayudarte?
+          </label>
+
+          <textarea
+            id="message"
+            placeholder="Cuéntanos qué necesita tu empresa..."
+            required
+          ></textarea>
+
+        </div>
+
+
+
+        <button
+          type="submit"
+          class="btn btn-primary"
+        >
+
+          Enviar consulta por WhatsApp
+
+          <i class="fa-brands fa-whatsapp"></i>
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
+  <footer>
+
+    <div class="container footer-content">
+
+      <div>
+
+        © 2026 OPTIS.
+        Todos los derechos reservados.
+
+      </div>
+
+
+      <div>
+
+        Granada, España ·
+        Transformación Digital
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- =====================================
+       BOTÓN WHATSAPP
+  ====================================== -->
+
+  <a
+    href="https://wa.me/34603024113?text=Hola%20OPTIS%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n."
+    target="_blank"
+    class="whatsapp"
+    aria-label="Contactar por WhatsApp"
+  >
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+  </a>
+
+
+
+  <!-- =====================================
+       JAVASCRIPT
+  ====================================== -->
+
+  <script>
+
+
+    /* -------------------------------------
+       ANIMACIONES AL HACER SCROLL
+    ------------------------------------- */
+
+    const reveals =
+      document.querySelectorAll(".reveal");
+
+
+    const revealOnScroll = () => {
+
+      const windowHeight =
+        window.innerHeight;
+
+
+      reveals.forEach((element) => {
+
+        const elementTop =
+          element.getBoundingClientRect().top;
+
+
+        if (
+          elementTop <
+          windowHeight - 100
+        ) {
+
+          element.classList.add("active");
+
+        }
+
+      });
+
+    };
+
+
+    window.addEventListener(
+      "scroll",
+      revealOnScroll
+    );
+
+
+    revealOnScroll();
+
+
+
+    /* -------------------------------------
+       FORMULARIO → WHATSAPP
+    ------------------------------------- */
+
+    const form =
+      document.getElementById(
+        "contactForm"
+      );
+
+
+    form.addEventListener(
+      "submit",
+      function(event) {
+
+        event.preventDefault();
+
+
+        const name =
+          document.getElementById("name").value;
+
+
+        const company =
+          document.getElementById("company").value;
+
+
+        const phone =
+          document.getElementById("phone").value;
+
+
+        const email =
+          document.getElementById("email").value;
+
+
+        const message =
+          document.getElementById("message").value;
+
+
+        const whatsappMessage =
+
+          "Hola OPTIS,%0A%0A" +
+
+          "*Nueva consulta desde la página web*%0A%0A" +
+
+          "*Nombre:* " +
+          name +
+
+          "%0A*Empresa:* " +
+          company +
+
+          "%0A*Teléfono:* " +
+          phone +
+
+          "%0A*Email:* " +
+          email +
+
+          "%0A%0A*Mensaje:*%0A" +
+          message;
+
+
+        const whatsappURL =
+
+          "https://wa.me/34603024113?text=" +
+
+          whatsappMessage;
+
+
+        window.open(
+          whatsappURL,
+          "_blank"
+        );
+
+      }
+    );
+
+
+
+    /* -------------------------------------
+       MENÚ MÓVIL
+       (VERSIÓN BÁSICA)
+    ------------------------------------- */
+
+    function toggleMenu() {
+
+      const nav =
+        document.querySelector(
+          ".nav-links"
+        );
+
+
+      if (
+        nav.style.display === "flex"
+      ) {
+
+        nav.style.display =
+          "none";
+
+      }
+
+      else {
+
+        nav.style.display =
+          "flex";
+
+        nav.style.position =
+          "absolute";
+
+        nav.style.top =
+          "78px";
+
+        nav.style.left =
+          "0";
+
+        nav.style.width =
+          "100%";
+
+        nav.style.padding =
+          "25px";
+
+        nav.style.flexDirection =
+          "column";
+
+        nav.style.background =
+          "#07111f";
+
+      }
+
+    }
+
+
+  </script>
+
+</body>
+</html>
