@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://optis.es/</loc></url>
-  <url><loc>https://optis.es/diseno-web-crm</loc></url>
-  <url><loc>https://optis.es/extras</loc></url>
-  <url><loc>https://optis.es/reservas</loc></url>
-  <url><loc>https://optis.es/whatsapp-ai</loc></url>
-  <url><loc>https://optis.es/precios</loc></url>
-  <url><loc>https://optis.es/como-funciona</loc></url>
-  <url><loc>https://optis.es/contacto</loc></url>
-  <url><loc>https://optis.es/acceso-clientes</loc></url>
-  <url><loc>https://optis.es/preguntas-frecuentes</loc></url>
-  <url><loc>https://optis.es/aviso-legal</loc></url>
-  <url><loc>https://optis.es/politica-de-privacidad</loc></url>
-  <url><loc>https://optis.es/politica-de-cookies</loc></url>
-  <url><loc>https://optis.es/condiciones-de-contratacion</loc></url>
+  <url><loc>https://optis.es/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority></url>
+  <url><loc>https://optis.es/optis-web/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://optis.es/web-peluquerias-barberias-granada/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://optis.es/web-centros-unas-estetica-granada/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://optis.es/web-gimnasios-granada/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://optis.es/web-centros-de-belleza-granada/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://optis.es/optis-app/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://optis.es/demos/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://optis.es/precios/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://optis.es/contacto/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://optis.es/aviso-legal/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://optis.es/privacidad/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://optis.es/cookies/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
 </urlset>
