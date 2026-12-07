@@ -1,4 +1,4 @@
-import{c}from"./createLucideIcon-C17Cm9Ce.js";/**
+import{c}from"./createLucideIcon-BrFY885W.js";/**
  * @license lucide-react v0.468.0 - ISC
  *
  * This source code is licensed under the ISC license.
