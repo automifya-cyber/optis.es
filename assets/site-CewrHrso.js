@@ -1,1 +1,0 @@
-const e={brand:"OPTIS",phoneDisplay:"614 851 507",phoneIntl:"34614851507",email:"info@optis.es",titular:"OPTIS",responsable:"Rubén Pérez Salaver",nif:"20079475S",domicilio:"Calle Federico García Lorca, 18200 Maracena (Granada)",updated:"7 de diciembre de 2026"},n=(a="")=>`https://wa.me/${e.phoneIntl}${a?`?text=${encodeURIComponent(a)}`:""}`;export{e as S,n as w};
