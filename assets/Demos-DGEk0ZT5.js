@@ -1,4 +1,4 @@
-import{j as e,L as l}from"./router-knTmzUCi.js";import{a as c}from"./demosReales-CBn_ZzMw.js";import{c as r}from"./createLucideIcon-COCqV32V.js";import{A as i}from"./arrow-right-5qzDXT_e.js";/**
+import{j as e,L as l}from"./router-CC0pYSqz.js";import{a as c}from"./demosReales-CBn_ZzMw.js";import{c as r}from"./createLucideIcon-DrArkpS4.js";import{A as i}from"./arrow-right-BAXrpVZy.js";/**
  * @license lucide-react v0.468.0 - ISC
  *
  * This source code is licensed under the ISC license.
